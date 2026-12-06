@@ -32,15 +32,6 @@ Put an executable Bash file `get.sh` in the root of the repository. It runs
 on the person's machine with their rights, so it should say what it does,
 install into the person's home, and be safe to run twice.
 
-## Pages
-
-A project may show a page of its own in a folder here. The folder is written
-by a script of that project and is not edited here.
-
-| Folder | Page | Written by |
-| --- | --- | --- |
-| `axiom/` | <https://os-spaces.github.io/axiom/>, the homepage of Axiom with its install command | `site/publish.sh` of `DotNaos/axiom` |
-
 ## License
 
 AGPL-3.0-or-later, see [LICENSE](LICENSE).
