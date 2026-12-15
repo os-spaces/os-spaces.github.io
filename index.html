@@ -1,81 +1,16 @@
 <!doctype html>
 <html lang="de">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Das App-Verzeichnis von os-spaces. Web-Apps öffnen, Installationsbefehle kopieren und Pakete für macOS, Linux und Windows finden.">
-  <title>os-spaces — Apps &amp; Tools</title>
-  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="icon" href="icons/os-spaces.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="home.css?v=2">
-  <script type="module" src="home.js?v=2"></script>
-</head>
-<body>
-  <header class="wrap" id="entdecken">
-    <a href="./" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>os-spaces</a>
-    <a class="github" href="https://github.com/os-spaces">GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
-    <button class="theme" aria-label="Dunkelmodus" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24">
-        <g class="sun"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v1.5m0 17V22M2 12h1.5m17 0H22M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></g>
-        <path class="moon" d="M20 14A9 9 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/>
-      </svg>
-    </button>
-  </header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="title">
-      <h1 id="title">Apps, Tools<br> &amp; Installer<span>.</span></h1>
-      <div class="quick" id="installer">
-        <div class="quick-head">
-          <span class="prompt" aria-hidden="true">›_</span>
-          <label class="command-choice">
-            <select id="commands" aria-label="Installationsbefehl auswählen"></select>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          </label>
-          <div class="cycle">
-            <button id="prev" aria-label="Vorheriger Befehl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
-            <button id="next" aria-label="Nächster Befehl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
-          </div>
-        </div>
-        <label id="custom" hidden>Repository mit get.sh
-          <input type="text" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="os-spaces/projekt">
-        </label>
-        <div id="snippet" aria-live="polite"></div>
-        <div class="quick-foot">
-          <span id="requirement"></span>
-          <a id="script" href="install.sh" target="_blank" rel="noopener">Skript ansehen ↗</a>
-        </div>
-      </div>
-    </section>
-    <section id="apps" aria-label="App-Verzeichnis">
-      <div class="tools">
-        <div class="tabs" role="group" aria-label="Apps filtern">
-          <button data-mode="all" aria-pressed="true">Alle Apps <span></span></button>
-          <button data-mode="install" aria-pressed="false">Installer <span></span></button>
-          <button data-mode="web" aria-pressed="false">Web <span></span></button>
-        </div>
-        <label class="platform">
-          <select id="platform" aria-label="Betriebssystem">
-            <option value="">Alle Systeme</option><option>macOS</option><option>Windows</option><option>Linux</option>
-          </select>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </label>
-        <label class="search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/></svg>
-          <input type="search" placeholder="Apps suchen" aria-label="Apps suchen"><kbd>⌘ K</kbd>
-        </label>
-      </div>
-      <div id="list"></div>
-      <div class="empty" hidden>Keine passende App gefunden. <button>Filter zurücksetzen</button></div>
-      <span id="result" role="status" class="sr-only"></span>
-      <noscript>Bitte aktiviere JavaScript für den Katalog. Die <a href="https://github.com/os-spaces/os-spaces.github.io#readme">Installationsanleitung</a> ist auch ohne JavaScript verfügbar.</noscript>
-    </section>
-  </main>
-  <footer class="wrap">
-    <a href="https://github.com/os-spaces/os-spaces.github.io#readme">Installationsanleitung ↗</a>
-    <a href="https://github.com/DotNaos/os-spaces/blob/main/docs/store-web.md#installer-directory">Privater Katalog ↗</a>
-    <a href="#entdecken">Nach oben ↑</a>
-  </footer>
-</body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>os-spaces</title>
+<style>
+  :root { color-scheme: light dark; font: 16px/1.5 system-ui,sans-serif }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center }
+  main { text-align: center; padding: 24px }
+  h1 { font-size: 2.1rem; letter-spacing: -.065em; margin: 0 }
+  h1 span { color: #ed4929 }
+</style>
+<main><h1>os-spaces<span>.</span></h1><p>Der App-Katalog ist privat.</p></main>
 </html>
