@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>os-spaces</title>
+  <meta name="description" content="Axiom und Nabla entdecken, im Browser ausprobieren und über die GitHub CLI installieren.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="home.css">
+  <script defer src="home.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>os-spaces</a>
+  <nav aria-label="Bereiche">
+    <a href="#entdecken" aria-current="page">Entdecken</a>
+    <a href="#apps">Alle Apps</a>
+    <a href="#installer">Installer</a>
+  </nav>
+  <label class="search"><span aria-hidden="true"></span><input type="search" placeholder="Apps durchsuchen" aria-label="Apps durchsuchen"><kbd>⌘K</kbd></label>
+  <a class="avatar" aria-label="os-spaces auf GitHub" href="https://github.com/os-spaces">OS</a>
+</div></header>
+<main class="wrap" id="entdecken">
+  <div id="discovery">
+    <div class="heading"><div><p class="eyebrow" id="date"></p><h1>Entdecken</h1></div><a class="count" href="#installer">2 Apps · 2 Installer</a></div>
+    <article class="hero">
+      <div class="intro">
+        <div><p class="eyebrow">Im Fokus</p>
+          <h2>Strömungen<br>sichtbar machen.</h2>
+          <p class="lead">Wie entstehen Wirbel hinter einem Flügel? Mit Nabla kannst du den Luftstrom simulieren.</p>
+        </div>
+        <div class="app"><span class="icon nabla"><img src="/nabla/img/mark.svg" alt=""></span>
+          <div><b>Nabla</b><small>Strömungssimulation</small></div><a class="btn" href="/nabla/">Öffnen</a>
+        </div>
+      </div>
+      <div class="preview">
+        <div class="bar"><i></i><i></i><i></i><span>nabla</span></div>
+        <img src="/nabla/img/wing-water.webp" alt="Simulierte Strömung um ein Flügelprofil">
+      </div>
+    </article>
+    <div class="cards">
+      <article class="pink">
+        <p class="eyebrow">Axiom · Playground</p>
+        <h2>Eine Regel ändern und das Ergebnis direkt sehen.</h2>
+        <div class="app"><span class="icon axiom"><img src="https://axlang.dev/mark.svg" alt=""></span><div><b>Axiom</b><small>Im Browser ausprobieren</small></div><a class="btn" href="https://axlang.dev/play/">Öffnen</a></div>
+      </article>
+      <article class="peach">
+        <p class="eyebrow">Installation · Terminal</p>
+        <h2>Die passenden Befehle für deine Projekte.</h2>
+        <div class="app"><span class="icon terminal" aria-hidden="true">›_</span><div><b>Installer</b><small>Für die GitHub CLI</small></div><a class="btn" href="#installer">Ansehen</a></div>
+      </article>
+    </div>
+  </div>
+  <section id="apps" aria-labelledby="list-title">
+    <div class="directory"><h2 id="list-title">Alle Apps</h2>
+      <a href="https://github.com/DotNaos/os-spaces/blob/main/docs/store-web.md#installer-directory">Privater Katalog auf GitHub ↗</a>
+    </div>
+    <div class="list">
+      <article data-search="axiom sprache code modelle prüfung editor playground vscode">
+        <div class="app"><span class="icon axiom"><img src="https://axlang.dev/mark.svg" alt=""></span>
+          <div><b><a href="https://axlang.dev/">Axiom</a></b><small>Modelle schreiben und prüfen</small></div>
+          <button class="btn" data-install="axiom">Installieren</button>
+        </div>
+      </article>
+      <article data-search="nabla strömung simulation solver c++">
+        <div class="app"><span class="icon nabla"><img src="/nabla/img/mark.svg" alt=""></span>
+          <div><b><a href="/nabla/">Nabla</a></b><small>Strömungen simulieren</small></div>
+          <button class="btn" data-install="nabla">Installieren</button>
+        </div>
+      </article>
+    </div>
+    <p id="empty" role="status" hidden>Keine passende App gefunden.</p>
+  </section>
+  <section id="installer">
+    <h2>Installer</h2>
+    <p>Wähle eine App und kopiere den Befehl ins Terminal. Für private Projekte brauchst du die <a href="https://cli.github.com/">GitHub CLI</a> und Zugriff auf das Repository. Melde dich dafür mit <code>gh auth login</code> an.</p>
+    <div class="picker" role="group" aria-label="Projekt">
+      <button data-choice="axiom" aria-pressed="true">Axiom</button><button data-choice="nabla" aria-pressed="false">Nabla</button><button data-choice="other" aria-pressed="false">Anderes Projekt</button>
+    </div>
+    <label id="custom" hidden>Repository mit <code>get.sh</code>
+      <input autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="os-spaces/projekt">
+    </label>
+    <p id="info" aria-live="polite">Axiom installiert die CLI und bietet die VS-Code-Erweiterung optional an.</p>
+    <div class="command"><code tabindex="0" id="cmd">curl -fsSL https://os-spaces.github.io/install.sh | bash -s DotNaos/axiom</code><button id="copy" class="btn" aria-live="polite">Kopieren</button></div>
+    <div class="links"><a href="install.sh">Skript ansehen ↗</a><a href="https://github.com/os-spaces/os-spaces.github.io#readme">Anleitung ↗</a></div>
+  </section>
+</main>
+</body>
+</html>
