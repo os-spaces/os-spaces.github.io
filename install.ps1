@@ -91,8 +91,8 @@ function Invoke-OsSpacesInstall([string[]]$Arguments) {
             [Environment]::SetEnvironmentVariable($name, $environment[$name], 'Process')
         }
         # A new Windows PowerShell: get.ps1 may stop with exit without closing this terminal.
-        $shell = Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe'
-        if (-not $env:SystemRoot -or -not (Test-Path -LiteralPath $shell)) { $shell = (Get-Process -Id $PID).Path }
+        $shell = if ($env:SystemRoot) { Join-Path $env:SystemRoot 'System32\WindowsPowerShell\v1.0\powershell.exe' } else { '' }
+        if (-not $shell -or -not (Test-Path -LiteralPath $shell)) { $shell = (Get-Process -Id $PID).Path }
         & $shell -NoProfile -ExecutionPolicy Bypass -File $file @rest
         if ($LASTEXITCODE -ne 0) { throw "get.ps1 of $owner/$repository failed (exit $LASTEXITCODE)" }
     } finally {
